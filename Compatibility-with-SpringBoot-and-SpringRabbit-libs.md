@@ -41,4 +41,4 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 |       | 2.1.1  | 2.1.2  |
 |       | 2.1.2  | 2.1.3  |
 |       | 2.1.3  | 2.1.4  |
-|       | ✖️ 2.1.4 [issue](https://github.com/mytaxi/spring-multirabbit/issues/2) | 2.1.5  |
+|       | ✖️ 2.1.4 [(issue)](https://github.com/mytaxi/spring-multirabbit/issues/2) | 2.1.5  |
