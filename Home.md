@@ -8,9 +8,9 @@ However, the different versions of these libraries might imply in incompatibilit
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | ----- | -------- | ------ |
-| 1.5.5 | ✖️ 1.5.0  | 1.7.0  |
-|       | ✖️ 1.5.1  | 1.7.0  |
-|       | 1.5.2  | 1.7.1  |
+|       | ✖️ 1.5.0 (not supported) | 1.7.0  |
+|       | ✖️ 1.5.1 (not supported) | 1.7.0  |
+| 1.5.5 | 1.5.2  | 1.7.1  |
 |       | 1.5.3  | 1.7.2  |
 |       | 1.5.4  | 1.7.3  |
 |       | 1.5.5  | 1.7.3  |
