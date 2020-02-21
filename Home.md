@@ -4,7 +4,7 @@ The library **spring-multirabbit** depend on the following libraries from **Spri
 * spring-boot-autoconfigure
 * spring-rabbit
 
-However, the different versions of these libraries might imply in incompatibilities with **spring-multirabbit**. Bellow the versions of **spring-multirabbit** that are compatible with **Spring** libraries **spring-boot-autoconfigure** and **spring-rabbit**:
+However, the different versions of these libraries might imply in incompatibilities with **spring-multirabbit**. Bellow the table of compatibilities of **spring-multirabbit** with its **Spring** dependencies:
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | ----- | ------ | ------ |
@@ -13,6 +13,14 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | 2.2.0 | 2.2.2  | 2.2.2  |
 | 2.2.0 | 2.2.1  | 2.2.1  |
 | 2.2.0 | 2.2.0  | 2.2.0  |
+| 2.1.4 | 2.1.12 | 2.1.13 |
+| 2.1.4 | 2.1.11 | 2.1.12 |
+| 2.1.4 | 2.1.10 | 2.1.12 |
+| 2.1.4 | 2.1.9  | 2.1.11 |
+| 2.1.4 | 2.1.8  | 2.1.8  |
+| 2.1.4 | 2.1.7  | 2.1.8  |
+| 2.1.4 | 2.1.6  | 2.1.7  |
+| 2.1.4 | 2.1.5  | 2.1.6  |
 | 2.1.4 | 2.1.4  | 2.1.5  |
 | 2.1.0 | 2.1.3  | 2.1.4  |
 | 2.1.0 | 2.1.2  | 2.1.3  |
@@ -30,6 +38,8 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | 2.0.0 | 2.0.0  | 2.0.2  |
 
 ## Legacy SpringBoot Compatibility
+Versions that are not maintained any more:
+* 1.5.*
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | ----- | ------ | ------ |
