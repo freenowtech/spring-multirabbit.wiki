@@ -1,8 +1,8 @@
 # Compatibility with SpringBoot and SpringRabbit libs
 
 The library **spring-multirabbit** depend on the following libraries from **Spring**:
-* spring-boot-autoconfigure
-* spring-rabbit
+* `org.springframework.boot:spring-boot-autoconfigure`
+* `org.springframework.amqp:spring-rabbit`
 
 However, the different versions of these libraries might imply in incompatibilities with **spring-multirabbit**. Bellow the table of compatibilities of **spring-multirabbit** with its **Spring** dependencies:
 
