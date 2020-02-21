@@ -1,6 +1,19 @@
-# Compatibility with SpringBoot and SpringRabbit libs
+# Supported Versions
+SpringMultiRabbit follows SpringBoot [Support Policy](https://github.com/spring-projects/spring-boot/wiki/Supported-Versions#spring-boot-support-policy).
 
-The library **spring-multirabbit** depend on the following libraries from **Spring**:
+# Releases
+The following Spring MultiRabbit releases are available:
+
+## Supported Releases
+* `2.2.x`
+* `2.1.x` 
+
+## End of Life Releases
+* `2.0.x`
+* `1.5.x`
+
+# Compatibility
+Spring MultiRabbit depend on the following libraries from **Spring**:
 * `org.springframework.boot:spring-boot-autoconfigure`
 * `org.springframework.amqp:spring-rabbit`
 
