@@ -26,6 +26,14 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | 2.1.0 | 2.1.2  | 2.1.3  |
 | 2.1.0 | 2.1.1  | 2.1.2  |
 | 2.1.0 | 2.1.0  | 2.1.0  |
+
+## Legacy SpringBoot Compatibility
+Versions that are not maintained any more:
+* `2.0.x`
+* `1.5.x`
+
+spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
+| ----- | ------ | ------ |
 | 2.0.1 | 2.0.9  | 2.0.12 |
 | 2.0.1 | 2.0.8  | 2.0.11 |
 | 2.0.1 | 2.0.7  | 2.0.10 |
@@ -36,13 +44,6 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | 2.0.1 | 2.0.2  | 2.0.3  |
 | 2.0.1 | 2.0.1  | 2.0.3  |
 | 2.0.0 | 2.0.0  | 2.0.2  |
-
-## Legacy SpringBoot Compatibility
-Versions that are not maintained any more:
-* `com.mytaxi.spring.multirabbit:spring-multirabbit-lib:1.5.*`
-
-spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
-| ----- | ------ | ------ |
 | 1.5.5 | 1.5.20 | 1.7.13 |
 | 1.5.5 | 1.5.19 | 1.7.12 |
 | 1.5.5 | 1.5.18 | 1.7.11 |
