@@ -39,7 +39,7 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 
 ## Legacy SpringBoot Compatibility
 Versions that are not maintained any more:
-* `1.5.*`
+* `com.mytaxi.spring.multirabbit:spring-multirabbit-lib:1.5.*`
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | ----- | ------ | ------ |
