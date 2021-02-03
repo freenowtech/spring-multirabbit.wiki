@@ -21,7 +21,9 @@ However, the different versions of these libraries might imply in incompatibilit
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit
 | ----- | --------------- | --------------- |
+| 2.2.1 | [2.2.0, 2.2.4]  | [2.2.0, 2.2.4]  |
 | 2.2.0 | [2.2.0, 2.2.4]  | [2.2.0, 2.2.4]  |
+| 2.1.5 | [2.1.0, 2.1.18] | [2.1.0, 2.1.17] |
 | 2.1.4 | [2.1.4, 2.1.12] | [2.1.5, 2.1.13] |
 | 2.1.0 | [2.1.0, 2.1.3]  | [2.1.0, 2.1.4]  |
 
