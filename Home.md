@@ -5,8 +5,10 @@ SpringMultiRabbit follows SpringBoot [Support Policy](https://github.com/spring-
 The following Spring MultiRabbit releases are available:
 
 ## Supported Releases
-* `2.4.0`
-* `2.3.0`
+* `2.6.x`
+* `2.5.x`
+* `2.4.x`
+* `2.3.x`
 * `2.2.x`
 
 ## End of Life Releases
@@ -23,6 +25,8 @@ However, the different versions of these libraries might imply in incompatibilit
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit |
 | ----- | --------------- | --------------- |
+| 2.6.0 | [2.6.0, 2.6.7]  | [2.4.0, 2.4.4] |
+| 2.5.0 | [2.5.0, 2.5.13]  | [2.3.7, 2.3.16] |
 | 2.4.0 | [2.4.0, 2.4.13]  | [2.3.1, 2.3.12] |
 | 2.3.0 | [2.3.0, 2.3.9]  | [2.2.6, 2.2.15] |
 | 2.2.2 | [2.2.0, 2.2.13]  | [2.2.0, 2.2.14]  |
